@@ -1,0 +1,14 @@
+{
+  "name": "shakti-ai",
+  "version": "1.0.0",
+  "description": "SHAKTI AI - chat, image, photo and video assistant powered by Claude",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {}
+}
